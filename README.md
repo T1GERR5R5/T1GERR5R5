@@ -13,6 +13,20 @@ I build and experiment with technologies that connect perception, learning, simu
 - 🤖 **True Alpha Co-Build Program · True Innovation:** Humanoid Robot Development · **4 September 2026–Present**. Developing upper-body motion for a humanoid robot in simulation.
 - 💼 **National Telecom (NT):** Computer Vision Intern · **20 May–31 August 2026**. Worked on computer vision projects in object detection, video analysis, and 3D reconstruction.
 
+## 🚀 Selected Technical Projects
+
+- **Humanoid Robotics & Simulation** — Exploring humanoid robotics with an interest in reinforcement learning, robot control, simulation, and human–robot interaction. Interested in understanding how learned behaviors can be developed and evaluated in simulated environments.  
+  **NVIDIA Isaac Sim · Isaac Lab · ROS 2 · Reinforcement Learning**
+
+- **Vehicle Motion & Safety Analysis** — Explored computer vision approaches for understanding vehicle movement from video, including object detection, tracking, motion estimation, and visualization. Investigated how visual information can be transformed into meaningful motion and safety-related insights.  
+  **Python · OpenCV · Ultralytics YOLO · NumPy · PyTorch**
+
+- **Aerial Object Detection & Synthetic Data** — Explored object detection under challenging aerial viewpoints and investigated how synthetic data, augmentation, and different detection approaches can support computer vision experiments involving small objects and varying visual conditions.  
+  **YOLO · RT-DETR · SAHI · PyTorch · Albumentations · 3D Gaussian Splatting**
+
+- **3D Reconstruction & Simulation** — Explored reconstructing real-world scenes for simulation and computer vision experiments. Interested in generating new viewpoints from reconstructed environments and studying how vision models respond to different visual conditions.  
+  **3D Gaussian Splatting · NVIDIA Isaac Sim**
+
 ## 🔬 Research Interests
 
 - **Human–robot interaction:** Exploring how intelligent robots can naturally interact with people and provide useful assistance.
