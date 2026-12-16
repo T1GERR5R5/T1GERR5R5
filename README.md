@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Tiger! 👋</h1>
 
-<h3 align="center">Humanoid Robotics Research @ True Alpha Co-Build Program | CP @ Chulalongkorn University</h3>
+<h3 align="center">Humanoid Robot Development @ True Alpha Co-Build Program | CP @ Chulalongkorn University</h3>
 
 <p align="center">Computer Vision · Reinforcement Learning · Robotics Simulation · Software Development</p>
 
@@ -10,22 +10,22 @@ I’m **Adsadech Homjanya (Tiger)**, a second-year Computer Engineering student 
 
 I build and experiment with technologies that connect perception, learning, simulation, and interaction. My interests span computer vision, 3D reconstruction, robotics simulation, and AI-powered applications. I enjoy understanding how an approach works, implementing it, experimenting with it, and improving it based on the results.
 
-- 🔬 **True Alpha Co-Build Program · True Innovation:** Humanoid Robotics Research · **4 September 2026–Present**. Exploring humanoid robotics, reinforcement learning, and robotics simulation.
-- 💼 **National Telecom (NT):** Computer Vision Intern · **20 May–31 August 2026**. Worked on research and experimentation involving computer vision and 3D reconstruction.
+- 🤖 **True Alpha Co-Build Program · True Innovation:** Humanoid Robot Development · **4 September 2026–Present**. Implementing human-like booth pointing for a Unitree G1 shop greeter robot in simulation.
+- 💼 **National Telecom (NT):** Computer Vision Intern · **20 May–31 August 2026**. Worked on vehicle speed estimation, aerial vehicle detection, and 3D scene reconstruction.
 
 ## 🚀 Selected Technical Projects
 
-- **Humanoid Robotics & Simulation** — Exploring humanoid robotics with an interest in reinforcement learning, robot control, simulation, and human–robot interaction. Interested in understanding how learned behaviors can be developed and evaluated in simulated environments.  
-  **NVIDIA Isaac Sim · Isaac Lab · ROS 2 · Reinforcement Learning**
+- **Human-like Booth Pointing (Unitree G1)** — Implementing the motion a G1 humanoid uses to point customers to a booth. Extended the inverse kinematics so the arm straightens for far booths and bends for near ones, and tested the motion in simulation.  
+  **Python · MuJoCo · Inverse Kinematics**
 
-- **Vehicle Motion & Safety Analysis** — Explored computer vision approaches for understanding vehicle movement from video, including object detection, tracking, motion estimation, and visualization. Investigated how visual information can be transformed into meaningful motion and safety-related insights.  
+- **Vehicle Speed & Safety Analysis** — Built a pipeline that estimates vehicle speed from video using YOLO tracking, road-plane calibration, and a Kalman filter, and flags swerves, hard braking, and possible accidents.  
   **Python · OpenCV · Ultralytics YOLO · NumPy · PyTorch**
 
 - **Aerial Object Detection & Synthetic Data** — Explored object detection under challenging aerial viewpoints and investigated how synthetic data, augmentation, and different detection approaches can support computer vision experiments involving small objects and varying visual conditions.  
   **YOLO · RT-DETR · SAHI · PyTorch · Albumentations · 3D Gaussian Splatting**
 
-- **3D Reconstruction & Simulation** — Explored reconstructing real-world scenes for simulation and computer vision experiments. Interested in generating new viewpoints from reconstructed environments and studying how vision models respond to different visual conditions.  
-  **3D Gaussian Splatting · NVIDIA Isaac Sim**
+- **3D Reconstruction & Simulation** — Recorded video and used COLMAP and 3DGRUT to build 3D Gaussian Splatting models for simulation.  
+  **COLMAP · 3DGRUT · 3D Gaussian Splatting · NVIDIA Isaac Sim**
 
 ## 🔬 Research Interests
 
@@ -37,10 +37,10 @@ I build and experiment with technologies that connect perception, learning, simu
 
 ## 🎮 Hobby Projects
 
-- **[AnimalWizard](https://github.com/T1GERR5R5/ProgmethFinalProject)** — A two-player turn-based game featuring animal wizards, projectile physics, elemental attacks, cooldowns, and special abilities. Organized scene navigation, game control, physics, character models, and rendering into dedicated classes, with unit tests for core game behavior.  
+- **[AnimalWizard](https://github.com/T1GERR5R5/ProgmethFinalProject)** — Team project. A two-player turn-based game featuring animal wizards, projectile physics, elemental attacks, cooldowns, and special abilities. Organized scene navigation, game control, physics, character models, and rendering into dedicated classes, with unit tests for core game behavior.  
   **Java · JavaFX · Gradle · JUnit 5**
 
-- **[FileSumAI](https://github.com/T1GERR5R5/FileSumAL)** — An AI-powered document summarization application with file uploads, PDF and Word text extraction, user authentication, and saved summary history. Includes an Express backend, JWT authentication, and MongoDB storage.  
+- **[FileSumAI](https://github.com/T1GERR5R5/FileSumAL)** — Independent project. An AI-powered document summarization application with file uploads, PDF and Word text extraction, user authentication, and saved summary history. Includes an Express backend, JWT authentication, and MongoDB storage.  
   **JavaScript · Node.js · Express · MongoDB · Groq API**
 
 ---
@@ -73,7 +73,10 @@ I build and experiment with technologies that connect perception, learning, simu
 ![Isaac Sim](https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Isaac Lab](https://img.shields.io/badge/NVIDIA_Isaac_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-0B5FFF?style=for-the-badge)
 ![3D Gaussian Splatting](https://img.shields.io/badge/3D_Gaussian_Splatting-7C3AED?style=for-the-badge)
+![COLMAP](https://img.shields.io/badge/COLMAP-455A64?style=for-the-badge)
+![3DGRUT](https://img.shields.io/badge/3DGRUT-76B900?style=for-the-badge)
 
 ### Web & Databases
 
